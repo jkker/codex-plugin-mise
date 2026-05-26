@@ -1,0 +1,20 @@
+{
+  "name": "codex-plugin-mise",
+  "interface": {
+    "displayName": "Codex Plugin Mise"
+  },
+  "plugins": [
+    {
+      "name": "codex-plugin-mise",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-plugin-mise"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

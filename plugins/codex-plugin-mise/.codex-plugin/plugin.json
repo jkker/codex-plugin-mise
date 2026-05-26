@@ -1,0 +1,30 @@
+{
+  "name": "codex-plugin-mise",
+  "version": "0.1.0",
+  "description": "Activate mise before Codex shell tool commands so mise task aliases are available.",
+  "author": {
+    "name": "Jerry"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Jkker/codex-plugin-mise",
+  "homepage": "https://github.com/Jkker/codex-plugin-mise",
+  "keywords": [
+    "codex",
+    "mise",
+    "shell",
+    "hooks"
+  ],
+  "interface": {
+    "displayName": "Mise Shell Activation",
+    "shortDescription": "Activates mise for Codex shell commands.",
+    "longDescription": "Adds a PreToolUse hook that runs mise shell activation before shell commands, then evals the original command so mise-defined aliases such as ctx7 and gog are available inside Codex shell tool sessions.",
+    "developerName": "Jerry",
+    "category": "Productivity",
+    "capabilities": [
+      "Shell environment"
+    ],
+    "defaultPrompt": [
+      "Verify Codex shell mise aliases."
+    ]
+  }
+}
