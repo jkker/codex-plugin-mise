@@ -1,6 +1,6 @@
 {
   "name": "codex-plugin-mise",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Activate mise before Codex shell tool commands so mise task aliases are available.",
   "author": {
     "name": "Jerry"
@@ -8,6 +8,7 @@
   "license": "MIT",
   "repository": "https://github.com/Jkker/codex-plugin-mise",
   "homepage": "https://github.com/Jkker/codex-plugin-mise",
+  "hooks": "./hooks/hooks.json",
   "keywords": [
     "codex",
     "mise",

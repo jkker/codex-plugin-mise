@@ -46,5 +46,5 @@ plugins/codex-plugin-mise/hooks/hooks.json
 plugins/codex-plugin-mise/scripts/activate_mise_shell.py
 ```
 
-The hook command uses `${PLUGIN_ROOT}` so the plugin does not hardcode any user
-or checkout paths.
+The manifest points at `./hooks/hooks.json`, and the hook command uses
+`${PLUGIN_ROOT}` so the plugin does not hardcode any user or checkout paths.
